@@ -1,0 +1,48 @@
+{
+  "businesses": [
+    {
+      "id": "apollo-pharmacy",
+      "name": "Apollo Pharmacy",
+      "category": "pharmacy",
+      "tagline": "India's largest healthcare network, open 24/7 for you.",
+      "address": "45 Brigade Road, Bengaluru",
+      "phone": "+91 80 4999 5555",
+      "email": "refills@apollopharmacy.in",
+      "workingHours": [
+        { "day": "Mon - Sun", "hours": "24 Hours / 7 Days" }
+      ],
+      "deliveryAvailable": true,
+      "reservationsOpen": false,
+      "catalog": [
+        { "id": 1, "name": "Paracetamol 500mg", "unit": "strip of 10", "price": 22, "available": true, "stock": 500, "tags": ["fever", "pain", "headache"] },
+        { "id": 2, "name": "Dolo 650", "unit": "strip of 15", "price": 32, "available": true, "stock": 400, "tags": ["fever", "pain relief"] }
+      ],
+      "faqs": [
+        { "q": "How do I upload a prescription?", "a": "Simply upload a photo of your prescription directly in our AI chat assistant, and our pharmacist will verify it." },
+        { "q": "Is express delivery active now?", "a": "Yes, our 24/7 express dispatch delivers critical medicines in under 30 minutes." }
+      ]
+    },
+    {
+      "id": "starbucks",
+      "name": "Starbucks Coffee",
+      "category": "restaurant",
+      "tagline": "Inspiring and nurturing the human spirit — one cup and one neighborhood at a time.",
+      "address": "MG Road Metro Station, Bengaluru",
+      "phone": "+91 80 6600 4433",
+      "email": "orders@starbucks.com",
+      "workingHours": [
+        { "day": "Mon - Sun", "hours": "7:00 AM - 11:00 PM" }
+      ],
+      "deliveryAvailable": true,
+      "reservationsOpen": true,
+      "catalog": [
+        { "id": 1, "name": "Caramel Macchiato", "unit": "Grande cup", "price": 345, "available": true, "stock": 150, "tags": ["coffee", "sweet", "iced", "hot"] },
+        { "id": 2, "name": "Java Chip Frappuccino", "unit": "Tall cup", "price": 390, "available": true, "stock": 120, "tags": ["coffee", "cold", "blended", "chocolate"] }
+      ],
+      "faqs": [
+        { "q": "Do you offer customization?", "a": "Yes, you can specify milk alternatives (almond, oat, soy) or extra syrup shots via our AI assistant." },
+        { "q": "Is delivery available nearby?", "a": "Yes, we deliver within 4km through our premium delivery partners." }
+      ]
+    }
+  ]
+}
